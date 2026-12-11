@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact and Feedback - CampusNav</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpeg" alt="Logo" style="position: absolute; top: 0; left: 0; width: 80px; height: auto;">
+<div style="font-size: 30px; font-weight: bold; margin-left: 65px;">CampusNav</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="interactive.html">Stress Calculator</a>
+        <a href="contact.html">Feedback</a>
+        <a href="topic-specific.html">FAQs</a>
+</header>
+    </nav>
+</header>
+
+
+<!--  HEADING -->
+
+<section class="contact-heading">
+
+    <h1>We'd Love to Hear From You!</h1>
+    <p>Your feedback helps us make CampusNav better for every student.</p>
+
+</section>
+
+
+<!-- MAIN   -->
+
+<div class="contact-container">
+
+
+    <!-- LEFT SIDE INFORMATION -->
+
+    <div class="contact-info">
+
+        <h2>Get in Touch</h2>
+
+        
+        <div class="contact-info-card">
+
+            <h3>Have a Suggestion?</h3>
+
+            <p>
+                Share ideas for new features or information that could make CampusNav more useful.
+            </p>
+
+        </div>
+
+
+        <div class="contact-info-card">
+
+            <h3>Found an Error?</h3>
+
+            <p>
+                Tell us if you notice incorrect or missing information on any page.
+            </p>
+
+        </div>
+
+
+        <div class="contact-info-card">
+
+            <h3>Explore CampusNav</h3>
+
+            <p>
+                Visit our guide to explore useful university information and resources.
+            </p>
+
+            <a href="details.html">Explore the Guide</a>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- FEEDBACK FORM -->
+
+    <div class="feedback-form-container">
+
+        <h2>Send Us Your Feedback</h2>
+
+        <p>Fill in the details below.</p>
+
+
+        <form id="feedbackForm" novalidate>
+
+
+            <div class="form-group">
+
+                <label for="fullName" style="color: #172554;  font-size: 20px;">Full Name</label>
+
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label for="email" style="color: #172554;  font-size: 20px;">Email Address</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+
+            </div>
+
+
+            <!-- SUBJECT -->
+
+            <div class="form-group">
+
+                <label for="subject" style="color: #172554;  font-size: 20px;">Subject</label>
+
+                <select id="subject" required>
+
+                    <option value="">Choose a subject</option>
+
+                    <option value="General Question">General Question</option>
+
+                    <option value="Suggestion">Suggestion</option>
+
+                    <option value="Website Issue">Website Issue</option>
+
+                    <option value="Other">Other</option>
+
+                </select>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label style="color: #172554;  font-size: 20px;">How would you rate your experience?</label>
+
+                <div class="rating-options">
+
+                    <label>
+                        <input type="radio" name="rating" value="Excellent">
+                        Excellent
+                    </label>
+
+                    <label>
+                        <input type="radio" name="rating" value="Good">
+                        Good
+                    </label>
+
+                    <label>
+                        <input type="radio" name="rating" value="Average">
+                        Average
+                    </label>
+
+                    <label>
+                        <input type="radio" name="rating" value="Poor">
+                        Poor
+                    </label>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="form-group">
+
+                <label for="message" style="color: #172554;  font-size: 20px;">Your Feedback</label>
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="Write your feedback here..."
+                    required
+                ></textarea>
+
+            </div>
+
+
+
+            <div class="form-buttons">
+
+                <button type="submit" class="submit-btn">
+                    Submit Feedback
+                </button>
+
+                <button type="reset" class="clear-btn">
+                    Clear Form
+                </button>
+
+            </div>
+
+
+
+            <p id="formMessage" role="status" aria-live="polite"></p>
+
+
+        </form>
+
+    </div>
+
+</div>
+
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-left">
+
+            <img src="unilogo.png" alt="FAST University Logo" class="fast-logo">
+            <p>National University of Computer and Emerging Sciences</p>
+            <p>Islamabad Campus</p>
+
+            <div class="team-members">
+                <p>Hijab Fatima - <a href="mailto:i260774@isb.nu.edu.pk">i260774@isb.nu.edu.pk</a></p>
+                <p>Ajia Zahid - <a href="mailto:i260778@isb.nu.edu.pk">i260778@isb.nu.edu.pk</a></p>
+                <p>Manahil Fatima - <a href="mailto:i260756@isb.nu.edu.pk">i260756@isb.nu.edu.pk</a></p>
+            </div>
+
+        </div>
+
+
+        <div class="footer-about">
+            <h3>CampusNav</h3>
+            <p>Your Freshman Survival Guide</p>
+            <p>Making university life easier, one step at a time!</p>
+        </div>
+
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="interactive.html">Stress Calculator</a>
+            <a href="contact.html">Feedback</a>
+            <a href="topic-specific.html">FAQs</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 CampusNav | All Rights Reserved</p>
+    </div>
+
+</footer>
+
+
+<script src="contact.js"></script>
+
+</body>
+
+</html>
