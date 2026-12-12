@@ -1,0 +1,1224 @@
+
+body {
+    margin: 0;
+    font-family: 'Times New Roman';
+    background-color: #ffffff;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #ad8f42;
+}
+
+
+.welcome {
+    background-image: url('Homepage.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 120px 20px;
+    min-height: 550px;
+}
+
+.welcome h1 {
+    color: white;
+    font-size: 70px;
+    margin-bottom:2px;
+
+}
+
+.welcome h2 {
+    color: white;
+    font-size: 45px;
+    margin-bottom:2px;
+
+}
+
+.welcome p {
+margin:10px auto;
+    font-size: 25px;
+    max-width: 800px;
+    color: white;
+    text-align: center;
+
+}
+
+
+.btn {
+    display: inline-block;
+    background-color: #172554;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/*Features */
+#about{
+    font-size: 20px;
+
+}
+
+#guide h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.feature {
+    width: 250px;
+    padding: 20px;
+    border: 3px solid #172554;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.feature h3 {
+    color:#172554;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom:7px;
+    margin-top: 2px;
+
+}
+
+.feature p {
+    font-size: 20px;
+    line-height: 1.2;
+    color: #172554;
+    text-align: center;
+    margin-bottom:2px;
+
+}
+
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+
+/*END OF PAGE 1 CSS CODE*/
+
+
+/* Explore Page Heading */
+.explore-heading {
+    background-image: url('campus.jpeg');
+    background-size: 120%;
+    background-position:center;
+    text-align:center;
+    background-repeat: no-repeat;
+    text-size-adjust: 80px;
+    padding: 270px 20px;
+    min-height: 100px;
+
+}
+
+.explore-heading h1 {
+    color: #ffffff;
+    font-size: 70px;
+}
+
+.explore-heading p {
+    color: #ffffff;
+    font-size: 25px;
+}
+
+/* Search */
+#search-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+#searchInput {
+    width: 60%;
+    padding: 12px;
+    font-size: 20px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+/* Filter Buttons */
+.filter-buttons {
+    margin-top: 30px;
+}
+
+.filter-btn {
+    background-color: #212d48;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: #1d284d;
+}
+
+/* Cards Grid */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.cards-grid .card {
+    background-color: rgb(255, 255, 255);
+    padding: 25px;
+    width: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgb(42, 64, 113);
+    text-align: center;
+}
+
+.cards-grid .card h3 {
+    color: #15203d;
+    font-size: 25px;
+    margin-bottom: 2px;
+
+}
+.cards-grid .card p {
+    margin-top:2px;
+    color: #15203d;
+    font-size: 20px;
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.card-link:visited {
+    color: inherit;
+}
+
+.card-link:hover {
+    color: inherit;
+}
+
+/*Page 2 CSS ENDS HERE*/
+
+
+/* DETAILS PAGE */
+
+.details-heading {
+    background:linear-gradient(#ffffff ,#7b84a2);
+    padding: 100px 20px;
+    text-align: center;
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 47    0px;
+ 
+}
+
+.details-heading h1 {
+    color: #172554;
+    font-size: 60px;
+    margin-bottom: 0px;
+
+}
+
+.details-heading p {
+    color: #172554;
+    font-size: 30px;
+    margin-bottom: 0px;
+
+}
+
+
+/* TOPIC NAVIGATION */
+
+.details-navigation {
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 25px 15px;
+}
+
+.topic-link {
+    text-decoration: none;
+    color: #172554;
+    background-color: white;
+    border: 2px solid #172554;
+    padding: 12px 18px;
+    border-radius: 6px;
+    font-size: 20px;
+}
+
+.topic-link:hover,
+.topic-link.active {
+    background-color: #172554;
+    color: white;
+}
+
+
+/* MAIN CONTENT */
+
+.details-content {
+    margin: 30px auto;
+    width: 85%;
+    padding: 30px;
+    border: 2px solid #172554;
+    border-radius: 10px;
+    background-color: white;
+}
+
+
+/*  HEADINGS AND TEXT */
+
+.topic-section h2 {
+    font-size: 30px;
+    color: #172554;
+}
+
+.topic-section h3 {
+    font-size: 25px;
+    color: #172554;
+}
+
+.topic-section h4 {
+    font-size: 20px;
+    color: #172554;
+}
+
+.topic-section p,
+.topic-section li {
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+
+/* TABLES */
+
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.info-table th {
+    background-color: #172554;
+    color: white;
+}
+
+.info-table th,
+.info-table td {
+    border: 1px solid #172554;
+    padding: 12px;
+    text-align: left;
+    font-size: 20px;
+}
+.table-heading {
+    background-color: #d4e1ed;
+}
+
+.table-heading td {
+    border-right: none;
+    text-align: left;
+    color: #172554;
+}
+
+
+/*  CAMPUS IMAGES  */
+
+.campus-nav {
+    margin: 20px 0;
+}
+
+.campus-nav img {
+    width: 100%;
+    display: block;
+    border-radius: 5px;
+}
+
+.place-card {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.place-card img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 8px;
+    display: block;
+    border: 2px solid#172554;
+}
+
+
+/* PORTAL IMAGES */
+
+.portal-image {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.portal-image img {
+    width: 45%;
+    border: 2px solid #172554;
+    border-radius: 8px;
+}
+
+
+/* FACULTY LINKS */
+
+.faculty-card a {
+    color: #172554;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+
+/* PAGE 3 CSS ENDS HERE  */
+
+
+
+/* STRESS CALCULATOR PAGE */
+
+.stress-heading {
+    background:linear-gradient(#ffffff ,#7b84a2);
+    padding: 100px 20px;
+    text-align: center;
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 47    0px;
+}
+
+.stress-heading h1 {
+    color: #172554;
+    font-size: 70px;
+    margin-bottom: 0px;
+}
+
+.stress-heading p {
+    margin-top: 0px;
+    color: #172554;
+    font-size: 25px;
+}
+
+
+/* MAIN  */
+
+.stress-container {
+    width: 75%;
+    margin: 40px auto;
+    padding: 30px;
+    border: 2px solid #172554;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.stress-container h2 {
+    color: #172554;
+    text-align: center;
+    font-size: 28px;
+}
+
+
+
+/* QUESTION CARDS */
+
+.question-card {
+    background-color: #d4e1ed;
+    border: 1px solid #172554;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.question-card h3 {
+    color: #172554;
+    font-size: 20px;
+}
+
+.question-card select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #172554;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: white;
+}
+
+
+/* CALCULATE BUTTON */
+
+.stress-btn {
+    display: block;
+    margin: 25px auto;
+    padding: 13px 25px;
+    background-color: #172554;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+
+/* RESULT BOX */
+
+.result-box {
+    display: none;
+    background-color: #eff6ff;
+    border: 2px solid #172554;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.result-box h2 {
+    color: #172554;
+    font-size: 30px;
+}
+
+.result-box p {
+    color: #172554;
+    line-height: 1.6;
+    font-size: 25px;
+
+}
+
+.result-box a {
+    color: #172554;
+
+    font-size: 25px;
+
+}
+
+
+/* TRY AGAIN BUTTON */
+
+.try-again-btn {
+    background-color: #172554;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+
+
+/* page 4 CSS ends here*/
+
+
+
+/* CONTACT PAGE */
+
+.contact-heading {
+    background:linear-gradient(#ffffff ,#7b84a2);
+    padding: 100px 20px;
+    text-align: center;
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 47    0px;
+}
+
+.contact-heading h1 {
+    color: #172554;
+    font-size: 60px;
+    margin-bottom: 0px;
+
+}
+
+.contact-heading p {
+    margin-top: 0px;
+    color: #172554;
+    font-size: 25px;
+}
+
+
+/* MAIN LAYOUT */
+
+.contact-container {
+    display: flex;
+    gap: 20px;
+    width: 85%;
+    margin: 80px auto;
+    align-items: flex-start;
+}
+
+
+/* LEFT INFORMATION  */
+
+.contact-info {
+    flex: 1;
+    padding: 10px;
+}
+
+.contact-info h2 {
+    margin-top: 0px;
+    color: #172554;
+    font-size: 35px;
+    
+}
+
+
+.contact-info-card {
+    background-color: #ffffff;
+    border: 4px solid #172554;
+    padding: 18px;
+    margin-top: 10px;
+    border-radius: 6px;
+    
+}
+
+.contact-info-card h3 {
+    margin-top: 0px;
+    color: #172554;
+    font-size: 30px;
+    margin-bottom: 6px;
+
+}
+.contact-info-card p {
+    margin-top: 0px;
+    color: #172554;
+    font-size: 25px;
+
+}
+
+.contact-info-card a {
+    color: #172554;
+    font-weight: bold;
+
+}
+
+
+/* FORM CONTAINER */
+
+.feedback-form-container {
+    flex: 1.5;
+    background-color: white;
+    border: 5px solid #172554;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 2px 8px #dbeafe;
+}
+
+.feedback-form-container h2 {
+    color: #172554;
+    font-size: 35px;
+    margin-top: 0px;
+
+}
+
+.feedback-form-container > p {
+
+    color: #172554;
+}
+
+
+/* FORM INPUTS */
+
+.form-group {
+    margin: 22px 0;
+}
+
+.form-group > label {
+    display: block;
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #172554;
+    border-radius: 6px;
+    font-size: 20px;
+    font-family: 'Times New Roman';
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+/* RATING  */
+
+.rating-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.rating-options label {
+    color: #172554;
+    font-size: 20px;
+}
+
+.rating-options input {
+    accent-color: #172554;
+}
+
+
+/* FORM BUTTONS */
+
+.form-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.submit-btn,
+.clear-btn {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.submit-btn {
+    background-color: #172554;
+    color: white;
+}
+
+.submit-btn:hover {
+    background-color: #ffffff;
+    color: #172554;
+    border: 1px solid #172554;
+
+}
+
+.clear-btn {
+    background-color: #ffffff;
+    color: #172554;
+    border: 1px solid #172554;
+}
+
+.clear-btn:hover {
+    background-color: #172554;
+    color: #ffffff;
+    border: 1px solid #172554;
+
+
+}
+
+
+/* FORM MESSAGES */
+
+#formMessage {
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+.success-message {
+    color: #166534;
+}
+
+.error-message {
+    color: #b91c1c;
+}
+
+
+
+/*PAGE 5 page CSS ends here*/
+
+
+
+/* FAQ Page */
+
+.faq-heading {
+    background-image: url('Homepage.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    padding: 220px 20px;
+    min-height: 200px;
+}
+
+.faq-heading h1 {
+    color: #ffffff;
+    font-size: 60px;
+    margin-bottom:0px;
+
+}
+
+.faq-heading p {
+    color: #ffffff;
+    font-size: 20px;
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.4;
+}
+
+.faq-container {
+    width: 85%;
+    margin: 45px auto;
+}
+
+.faq-container h2 {
+    color: #172554;
+    text-align: center;
+    font-size: 50px;
+    margin-bottom:0px;
+}
+
+.faq-intro {
+    text-align: center;
+    color: #172554;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+#faqSearch {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #172554;
+    border-radius: 7px;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.faq-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.faq-filter {
+    background-color: #ffffff;
+    color: #172554;
+    border: 2px solid #172554;
+    padding: 11px 17px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 20px;
+
+}
+
+.faq-filter:hover,
+.faq-filter.active {
+    background-color: #172554;
+    color: white;
+}
+
+.faq-item {
+    background-color: white;
+    border: 1px solid #172554;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 18px;
+    background-color: #ffffff;
+    border: none;
+    text-align: left;
+    color: #172554;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-question:hover {
+    background-color: #dbeafe;
+}
+
+.faq-answer {
+    padding: 18px;
+    color: #444;
+    line-height: 1.6;
+    display: none;
+    font-size: 18px;
+}
+
+.faq-ending {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.faq-ending p {
+    max-width: 650px;
+    margin: 15px auto 25px;
+    line-height: 1.6;
+}
+
+.faq-ending a {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #172554;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.faq-ending a:hover {
+    background-color: white;
+}
+
+#noResults {
+    text-align: center;
+    color: #b91c1c;
+    padding: 20px;
+}
+
+
+
+
+/* MAIN FOOTER */
+
+.main-footer {
+    background-color: #172554;
+    color: white;
+    padding: 30px 45px 0;
+    margin-top: 40px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start;
+    padding-bottom: 25px;
+}
+
+/* LEFT */
+
+.footer-left {
+    text-align: left;
+    padding-right: 15px;
+}
+
+.fast-logo {
+    width: 140px;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+
+.footer-left p {
+    font-size: 17px;
+    line-height: 1.2;
+    margin: 5px 0;
+}
+
+.team-members {
+    margin-top: 15px;
+}
+
+.team-members p {
+    white-space: nowrap;
+}
+
+.team-members a {
+    color: #bfdbfe;
+    text-decoration: none;
+}
+
+.team-members a:hover {
+    text-decoration: underline;
+}
+
+/* MIDDLE */
+
+.footer-about {
+    text-align: center;
+    padding: 20px 15px 0;
+}
+
+.footer-about h3,
+.footer-links h3 {
+    font-size: 20px;
+    color: #dbeafe;
+    margin-bottom: 10px;
+}
+
+.footer-about p {
+    font-size: 17px;
+    line-height: 1.2;
+}
+
+/* RIGHT */
+
+.footer-links {
+    text-align: left;
+    padding-top: 20px; 
+    justify-self: end;
+}
+
+.footer-links a {
+    display: block;
+    color: #dbeafe;
+    text-decoration: none;
+    font-size: 17px;
+    margin: 9px 0;
+}
+
+.footer-links a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    text-align: center;
+    padding: 12px;
+}
+
+.footer-bottom p {
+    font-size: 18px;
+    margin: 0;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+
+@media (max-width: 700px) {
+
+    /* HEADER AND NAVIGATION */
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+
+    /* HOME PAGE */
+
+    .welcome {
+        padding: 80px 15px;
+        min-height: auto;
+    }
+
+    .welcome h1 {
+        font-size: 35px;
+    }
+
+    .welcome h2 {
+        font-size: 27px;
+    }
+
+    .welcome p {
+        font-size: 18px;
+    }
+
+    .features {
+        gap: 15px;
+    }
+
+    .feature {
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+
+
+    /* EXPLORE PAGE */
+
+    .explore-heading {
+        padding: 100px 15px;
+        background-size: cover;
+    }
+
+    .explore-heading h1 {
+        font-size: 35px;
+    }
+
+    .explore-heading p {
+        font-size: 18px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    #searchInput {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+
+    /* DETAILS PAGE */
+
+    .details-heading h1 {
+        font-size: 35px;
+    }
+
+    .details-heading p {
+        font-size: 20px;
+    }
+
+    .details-content {
+        width: auto;
+        margin: 15px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .details-layout {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .details-menu {
+        width: auto;
+        align-self: stretch;
+    }
+
+    .portal-image img {
+        width: 100%;
+    }
+
+    .info-table th,
+    .info-table td {
+        font-size: 15px;
+        padding: 8px;
+    }
+
+
+    /* STRESS CALCULATOR PAGE */
+
+    .stress-container {
+        width: auto;
+        margin: 15px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .stress-heading h1 {
+        font-size: 35px;
+    }
+
+    .stress-heading p {
+        font-size: 18px;
+    }
+
+
+    /* CONTACT PAGE */
+
+    .contact-container {
+        flex-direction: column;
+        width: auto;
+        margin: 20px;
+        gap: 15px;
+    }
+
+    .feedback-form-container {
+        width: auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .contact-info h2,
+    .feedback-form-container h2 {
+        font-size: 27px;
+    }
+
+
+    /* FAQ PAGE */
+
+    .faq-container {
+        width: auto;
+        margin: 25px 15px;
+    }
+
+    .faq-heading {
+        padding: 100px 15px;
+    }
+
+    .faq-heading h1 {
+        font-size: 28px;
+    }
+
+    .faq-heading p {
+        font-size: 17px;
+    }
+
+    .faq-container h2 {
+        font-size: 32px;
+    }
+
+
+    /* FOOTER */
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-about {
+        text-align: left;
+        padding: 0;
+    }
+
+    .footer-links {
+        padding: 0;
+        justify-self: start;
+    }
+
+    .team-members p {
+        white-space: normal;
+    }
+
+    .main-footer {
+        padding: 25px 20px 0;
+    }
+
+    /* GENERAL IMAGES */
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+}
