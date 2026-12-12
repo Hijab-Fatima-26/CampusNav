@@ -1,0 +1,186 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Stress Check - CampusNav</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpeg" alt="Logo" style="position: absolute; top: 0; left: 0; width: 80px; height: auto;">
+    <div style="font-size: 30px; font-weight: bold; margin-left: 65px;">CampusNav</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="interactive.html">Stress Calculator</a>
+        <a href="contact.html">Feedback</a>
+        <a href="topic-specific.html">FAQs</a>
+</header>
+    </nav>
+</header>
+
+
+<section class="stress-heading">
+
+    <h1>Stress Calculator</h1>
+
+    <p>Lets check how well you are managing your university life!</p>
+
+</section>
+
+
+<div class="stress-container">
+
+    <h2>How are you managing university life?</h2>
+
+    <p style="color: #172554; text-align: center;">Answer these five questions to receive a simple study routine check.</p>
+    <p style="color: red;">(Disclaimer: This calculator provides a general indication of your current stress levels and is not a clinical diagnosis. If stress is affecting your daily life, consider seeking professional support)</p>
+
+
+    <form id="stressForm">
+
+
+        <div class="question-card">
+
+            <h3>1. How many hours do you study outside class daily?</h3>
+
+            <select id="studyHours" required>
+                <option value="">Select an answer</option>
+                <option value="Less than 1 hour">Less than 1 hour</option>
+                <option value="1-2 hours">1-2 hours</option>
+                <option value="2-4 hours">2-4 hours</option>
+                <option value="More than 4 hours">More than 4 hours</option>
+            </select>
+
+        </div>
+
+
+        <div class="question-card">
+
+            <h3>2. How often do you complete assignments on time?</h3>
+
+            <select id="assignments" required>
+                <option value="">Select an answer</option>
+                <option value="4">Always</option>
+                <option value="3">Usually</option>
+                <option value="2">Sometimes</option>
+                <option value="1">Rarely</option>
+            </select>
+
+        </div>
+
+
+        <div class="question-card">
+
+            <h3>3. How well do you manage your study schedule?</h3>
+
+            <select id="schedule" required>
+                <option value="">Select an answer</option>
+                <option value="4">Very well</option>
+                <option value="3">Well</option>
+                <option value="2">Sometimes struggle</option>
+                <option value="1">Often struggle</option>
+            </select>
+
+        </div>
+
+
+        <div class="question-card">
+
+            <h3>4. How often do you take breaks while studying?</h3>
+
+            <select id="breaks" required>
+                <option value="">Select an answer</option>
+                <option value="4">Regularly</option>
+                <option value="3">Sometimes</option>
+                <option value="2">Rarely</option>
+                <option value="1">Almost never</option>
+            </select>
+
+        </div>
+
+
+        <div class="question-card">
+
+            <h3>5. How manageable does your current workload feel?</h3>
+
+            <select id="workload" required>
+                <option value="">Select an answer</option>
+                <option value="4">Very manageable</option>
+                <option value="3">Manageable</option>
+                <option value="2">Difficult sometimes</option>
+                <option value="1">Very difficult</option>
+            </select>
+
+        </div>
+
+
+        <button type="submit" class="stress-btn">
+            Calculate My Result
+        </button>
+
+    </form>
+
+
+    <!-- RESULT  -->
+
+    <div id="result" class="result-box">
+
+    </div>
+
+</div>
+
+
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-left">
+
+            <img src="unilogo.png" alt="FAST University Logo" class="fast-logo">
+            <p>National University of Computer and Emerging Sciences</p>
+            <p>Islamabad Campus</p>
+
+            <div class="team-members">
+                <p>Hijab Fatima - <a href="mailto:i260774@isb.nu.edu.pk">i260774@isb.nu.edu.pk</a></p>
+                <p>Ajia Zahid - <a href="mailto:i260778@isb.nu.edu.pk">i260778@isb.nu.edu.pk</a></p>
+                <p>Manahil Fatima - <a href="mailto:i260756@isb.nu.edu.pk">i260756@isb.nu.edu.pk</a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-about">
+            <h3>CampusNav</h3>
+            <p>Your Freshman Survival Guide</p>
+            <p>Making university life easier, one step at a time!</p>
+        </div>
+
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="interactive.html">Stress Calculator</a>
+            <a href="contact.html">Feedback</a>
+            <a href="topic-specific.html">FAQs</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 CampusNav | All Rights Reserved</p>
+    </div>
+
+</footer>
+
+<script src="interactive.js"></script>
+
+</body>
+
+</html>
