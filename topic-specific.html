@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freshman Help Desk - CampusNav</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <img src="logo.jpeg" alt="Logo" style="position: absolute; top: 0; left: 0; width: 80px; height: auto;">
+        <div style="font-size: 30px; font-weight: bold; margin-left: 65px;">CampusNav</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="interactive.html">Stress Calculator</a>
+            <a href="contact.html">Feedback</a>
+            <a href="topic-specific.html">FAQs</a>
+</header>
+
+<section class="faq-heading">
+    <h1>Still Have Questions? We Got You.</h1>
+    <p>
+        University life comes with new experiences and challenges.</p>
+        <p>Find quick answers to common questions and make your journey easier.
+    </p>
+</section>
+
+<main class="faq-container">
+
+    <h2>Freshman FAQs</h2>
+    <p class="faq-intro">
+        Browse common questions or search for the help you need.
+    </p>
+
+    <input type="text" id="faqSearch"
+    placeholder="Search your question...">
+
+    <div class="faq-categories">
+        <button class="faq-filter active" data-category="All">All</button>
+        <button class="faq-filter" data-category="Getting Started">Getting Started</button>
+        <button class="faq-filter" data-category="Academic Issues">Academic Issues</button>
+        <button class="faq-filter" data-category="Campus Life">Campus Life</button>
+        <button class="faq-filter" data-category="Student Support">Student Support</button>
+    </div>
+
+    <div id="faqList"></div>
+
+    <p id="noResults" style="display:none;">
+        No matching questions found. Try another search.
+    </p>
+
+</main>
+
+
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-left">
+
+            <img src="unilogo.png" alt="FAST University Logo" class="fast-logo">
+            <p>National University of Computer and Emerging Sciences</p>
+            <p>Islamabad Campus</p>
+
+            <div class="team-members">
+                <p>Hijab Fatima - <a href="mailto:i260774@isb.nu.edu.pk">i260774@isb.nu.edu.pk</a></p>
+                <p>Ajia Zahid - <a href="mailto:i260778@isb.nu.edu.pk">i260778@isb.nu.edu.pk</a></p>
+                <p>Manahil Fatima - <a href="mailto:i260756@isb.nu.edu.pk">i260756@isb.nu.edu.pk</a></p>
+            </div>
+
+        </div>
+
+
+        <div class="footer-about">
+            <h3>CampusNav</h3>
+            <p>Your Freshman Survival Guide</p>
+            <p>Making university life easier, one step at a time!</p>
+        </div>
+
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+            <a href="explore.html">Explore</a>
+            <a href="interactive.html">Stress Calculator</a>
+            <a href="contact.html">Feedback</a>
+            <a href="topic-specific.html">FAQs</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 CampusNav | All Rights Reserved</p>
+    </div>
+
+</footer>
+
+<script src="faq.js"></script>
+
+</body>
+</html>
